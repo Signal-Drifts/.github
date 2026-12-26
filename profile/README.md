@@ -2,9 +2,9 @@
 
 Welcome to **AI Signal Drift**!
 
-A playground for learning AI and building apps.
+Explore [AI skills for solopreneurs](https://github.com/Signal-Drifts/awesome-ai-skills-for-solopreneurs), tools for working with language models, and projects that help you check AI agents for security risks.
 
-Explore projects on LLM tooling, agent security, and practical macOS utilities. Browse the pinned repositories to find practical tools for everyday use.
+You’ll also find macOS apps for recording audio, converting files and organizing your work.
 
 For in-depth analysis of AI and tools, subscribe to my **[Newsletter](https://signaldrifts.substack.com/)**.
 
@@ -12,7 +12,6 @@ For in-depth analysis of AI and tools, subscribe to my **[Newsletter](https://si
 
 <img src="./white-line-fixed.svg" width="100%" alt="White line">
 
-<p>
-  <img width="56" height="39" alt="Git Profile Signature Logo" src="https://github.com/user-attachments/assets/9d9cbf8d-4d6b-4d09-96eb-0a063cfe2b6a" /><br>
-  <strong>AI Signal Drift</strong>
-</p>
+<img width="56" height="39" alt="Git Profile Signature Logo" src="https://github.com/user-attachments/assets/9d9cbf8d-4d6b-4d09-96eb-0a063cfe2b6a" />
+
+#### **AI Signal Drift**
