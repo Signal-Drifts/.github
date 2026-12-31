@@ -2,9 +2,9 @@
 
 Welcome to **AI Signal Drift**!
 
-I write about AI research and build tools to explore how the ideas in those papers work in practice. Here you’ll find projects you can try, adapt and build on.
+I write about AI research and build tools to explore how the ideas in those papers work in practice. I also put together practical guides for small business owners and startup founders.
 
-Start with [the papers that shaped AI](https://github.com/Signal-Drifts/AI-History) or try one of [20 Claude Code skills for solopreneurs](https://github.com/Signal-Drifts/awesome-ai-skills-for-solopreneurs/tree/main/01-claude-code-skills).
+Explore [the papers that shaped AI](https://github.com/Signal-Drifts/AI-History) or browse [AI Skills for Small Businesses](https://github.com/Signal-Drifts/ai-skills-for-small-businesses). The first collection includes [20 Claude Code skills](https://github.com/Signal-Drifts/ai-skills-for-small-businesses/tree/main/01-claude-code-skills) for tasks like comparing prices, drafting proposals and organizing receipts.
 
 In my [newsletter](https://signaldrifts.substack.com/), I cover what’s changing in AI, which claims hold up and how to put new tools to work.
 
