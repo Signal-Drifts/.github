@@ -12,6 +12,6 @@ In my [newsletter](https://signaldrifts.substack.com/), I cover what’s changin
 
 <img src="./white-line-fixed.svg" width="100%" alt="White line">
 
-<img width="56" height="39" alt="Git Profile Signature Logo" src="https://github.com/user-attachments/assets/9d9cbf8d-4d6b-4d09-96eb-0a063cfe2b6a" />
+<img width="48" height="48" alt="AI Signal Drift" src="https://resources.aisignaldrift.com/ai-signal-drift.png" />
 
 #### **AI Signal Drift**
